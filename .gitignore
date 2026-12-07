@@ -1,0 +1,15 @@
+# Dados da conta Oracle - NUNCA commitar
+state.json
+success.json
+*.pem
+.env
+.oci/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Sistema
+.DS_Store
